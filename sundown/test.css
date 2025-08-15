@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gilroy";
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  padding: 100px;
+}
+#hero1 {
+  height: 30vw;
+  width: 50vw;
+  background-color: orangered;
+  filter: blur(20px);
+  position: absolute;
+  border-radius: 50% 0 0 50%;
+}
+#hero2 {
+  border-radius: 50%;
+  height: 30vw;
+  filter: blur(20px);
+  width: 30vw;
+  background-color: orangered;
+  animation: anime 3s linear infinite alternate;
+  position: absolute;
+}
+@keyframes anime {
+  from {
+    transform: translate(-10%, -10%);
+  }
+  to {
+    transform: translate(10%, 10%);
+  }
+}

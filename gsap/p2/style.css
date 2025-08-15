@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+body {
+  overflow-x: hidden;
+}
+#page1 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#page2 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#page3 {
+  width: 100%;
+  height: 100%;
+  justify-content: flex-start;
+  display: flex;
+  align-items: center;
+}
+.box {
+  height: 300px;
+  width: 300px;
+  background-color: violet;
+}
+#page3 h2 {
+  font-size: 40vw;
+}
+footer {
+  position: absolute;
+  bottom: -1;
+  width: 100%;
+  height: 100px;
+  background-color: red;
+}

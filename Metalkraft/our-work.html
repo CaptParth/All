@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-noise"></div>
+
+  
+
+      <section class="section">
+        <div class="container">
+          <div class="filters">
+            <button class="pill active" data-filter="all">All</button>
+            <button class="pill" data-filter="grills">A & E</button>
+            <button class="pill" data-filter="gates">C & F</button>
+            <button class="pill" data-filter="shutters">B</button>
+            <button class="pill" data-filter="stairs">D</button>
+          </div>
+          <div class="grid3 gallery-grid">
+            <figure class="tile reveal" data-tag="grills">
+              <img
+                src=""
+                alt=""
+              />
+              <figcaption>A</figcaption>
+            </figure>
+            <figure class="tile reveal" data-tag="shutters">
+              <img
+                src="https://images.unsplash.com/photo-1530345587805-78d9f581aa3b?q=80&w=1200&auto=format&fit=crop"
+                alt="B"
+              />
+              <figcaption>B</figcaption>
+            </figure>
+            <figure class="tile reveal" data-tag="gates">
+              <img
+                src=""
+                alt="C"
+              />
+              <figcaption>C</figcaption>
+            </figure>
+            <figure class="tile reveal" data-tag="stairs">
+              <img
+                src="https://images.unsplash.com/photo-1590764184697-49e1a0cea0a0?q=80&w=1200&auto=format&fit=crop"
+                alt="D"
+              />
+              <figcaption>D</figcaption>
+            </figure>
+            <figure class="tile reveal" data-tag="grills">
+              <img
+                src="https://images.unsplash.com/photo-1530014678131-d3ccf7690f2c?q=80&w=1200&auto=format&fit=crop"
+                alt="E"
+              />
+              <figcaption>E</figcaption>
+            </figure>
+            <figure class="tile reveal" data-tag="gates">
+              <img
+                src="https://images.unsplash.com/photo-1504280645497-100b53f16d33?q=80&w=1200&auto=format&fit=crop"
+                alt="F"
+              />
+              <figcaption>F</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
